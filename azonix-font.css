@@ -1,0 +1,33 @@
+/* Azonix Font - Ready for Carrd Custom Code */
+
+/* Font Face Declaration */
+@font-face {
+  font-family: 'Azonix';
+  src: url('https://cdn.jsdelivr.net/gh/shannonmccullar/custom-font@main/fonts/AzonixRegular.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/shannonmccullar/custom-font@main/fonts/AzonixRegular.woff') format('woff'),
+       url('https://cdn.jsdelivr.net/gh/shannonmccullar/custom-font@main/fonts/AzonixRegular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Apply to specific elements */
+.azonix-text {
+  font-family: 'Azonix', sans-serif;
+}
+
+/* Apply to headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Azonix', sans-serif;
+}
+
+/* Apply to all text (use with caution) */
+body {
+  font-family: 'Azonix', sans-serif;
+}
+
+/* Apply to specific Carrd elements */
+.crd-text, .crd-heading {
+  font-family: 'Azonix', sans-serif;
+}
+
