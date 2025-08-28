@@ -22,9 +22,9 @@
 ```css
 @font-face {
   font-family: 'Azonix';
-  src: url('https://cdn.jsdelivr.net/gh/shannonmccullar/custom-font@main/fonts/AzonixRegular.woff2') format('woff2'),
-       url('https://cdn.jsdelivr.net/gh/shannonmccullar/custom-font@main/fonts/AzonixRegular.woff') format('woff'),
-       url('https://cdn.jsdelivr.net/gh/shannonmccullar/custom-font@main/fonts/AzonixRegular.ttf') format('truetype');
+  src: url('https://cdn.jsdelivr.net/gh/shannonmccullar/custom-fonts@main/fonts/AzonixRegular.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/shannonmccullar/custom-fonts@main/fonts/AzonixRegular.woff') format('woff'),
+       url('https://cdn.jsdelivr.net/gh/shannonmccullar/custom-fonts@main/fonts/AzonixRegular.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
